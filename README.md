@@ -108,7 +108,7 @@ Please do not include passwords, email contents or other sensitive data in scree
 
 Η τρέχουσα έκδοση **v1.1.0** επεκτείνει σημαντικά την ελληνική τοπικοποίηση του Classic Web Client και περιλαμβάνει **6.092 εγγραφές** στα βασικά message bundles, μαζί με πλήρη έλεγχο για keys, placeholders και markup.
 
-Η μετάφραση έχει δοκιμαστεί σε πραγματική εγκατάσταση Zimbra 10.1.18 και 10.1.20.
+Η μετάφραση έχει δοκιμαστεί σε πραγματική εγκατάσταση Zimbra 10.1.18 (FOSS) και 10.1.20 (FOSS).
 
 Για εγκατάσταση:
 
