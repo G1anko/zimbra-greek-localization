@@ -8,8 +8,8 @@ This project provides Greek message bundles, keyboard-shortcut descriptions and 
 
 ## Tested versions
 
-- Zimbra 10.1.18
-- Zimbra 10.1.20
+- Zimbra 10.1.18 (FOSS)
+- Zimbra 10.1.20 (FOSS)
 - Zimbra 10.1.21 (FOSS)
 
 The installer performs strict source checks before changing files. If the installed English bundles differ from the exact reference snapshot, it falls back to a key/placeholder compatibility check and stops if anything is unsafe or incompatible.
@@ -109,7 +109,7 @@ Please do not include passwords, email contents or other sensitive data in scree
 
 Η τρέχουσα έκδοση **v1.1.0** επεκτείνει σημαντικά την ελληνική τοπικοποίηση του Classic Web Client και περιλαμβάνει **6.092 εγγραφές** στα βασικά message bundles, μαζί με πλήρη έλεγχο για keys, placeholders και markup.
 
-Η μετάφραση έχει δοκιμαστεί σε πραγματική εγκατάσταση Zimbra 10.1.18, 10.1.20 και 10.1.21 FOSS.
+Η μετάφραση έχει δοκιμαστεί σε πραγματική εγκατάσταση Zimbra 10.1.18 (FOSS), 10.1.20 (FOSS) και 10.1.21 (FOSS).
 
 Για εγκατάσταση:
 
