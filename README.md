@@ -8,8 +8,8 @@ This project provides Greek message bundles, keyboard-shortcut descriptions and 
 
 ## Tested versions
 
-- Zimbra 10.1.18
-- Zimbra 10.1.20
+- Zimbra 10.1.18 (FOSS)
+- Zimbra 10.1.20 (FOSS)
 - Zimbra 10.1.21 (FOSS)
 
 The installer performs strict source checks before changing files. If the installed English bundles differ from the exact reference snapshot, it falls back to a key/placeholder compatibility check and stops if anything is unsafe or incompatible.
